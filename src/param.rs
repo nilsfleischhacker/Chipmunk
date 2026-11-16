@@ -9,9 +9,9 @@ pub const ALPHA: usize = 16;
 /// Height of the tree
 pub const HEIGHT: usize = 5;
 /// base of the decomposition: the decomposed poly have coefficients between [-zeta, zeta]
-pub const ZETA: u32 = 384;
+pub const ZETA: u32 = 395;
 /// the arity: 2 * zeta + 1
-pub const TWO_ZETA_PLUS_ONE: u32 = 769;
+pub const TWO_ZETA_PLUS_ONE: u32 = 791;
 
 // =================HOTS PARAM=================
 /// HOTS modulus, prime and 1 modulo 2N.
